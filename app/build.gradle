@@ -21,7 +21,10 @@ android {
         versionCode 1
         versionName '1.0'
         buildConfigField 'boolean', 'USE_FIRESTORE_EMULATOR', useFirestoreEmulator.toString()
-        manifestPlaceholders = [allowDemoCleartext: useFirestoreEmulator.toString()]
+        manifestPlaceholders = [
+                allowDemoCleartext: useFirestoreEmulator.toString(),
+                enableHardwareRendering: (!useFirestoreEmulator).toString()
+        ]
     }
 
     buildFeatures {
