@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Student Counter</string>
+    <string name="name_label">Student name</string>
+    <string name="name_hint">Enter student name</string>
+    <string name="section_label">Section</string>
+    <string name="section_hint">For example, 7X</string>
+    <string name="save_button">Save Student</string>
+    <string name="view_button">View Students</string>
+    <string name="enter_name">Enter the student name.</string>
+    <string name="enter_section">Enter the section.</string>
+    <string name="complete_fields">Enter both the student name and section.</string>
+    <string name="saving">Saving student…</string>
+    <string name="saved_student">Saved as %1$s.</string>
+    <string name="save_failed">Could not save the student. Check your connection or try again.</string>
+    <string name="records_title">Saved Students</string>
+    <string name="refresh">Refresh</string>
+    <string name="back">Back</string>
+    <string name="loading">Loading student records…</string>
+    <string name="read_failed">Could not load the records. Check your connection and tap Refresh.</string>
+    <string name="no_students">No students have been saved yet.</string>
+    <string name="student_row">%1$s\n%2$s — Section %3$s</string>
+    <plurals name="record_count">
+        <item quantity="one">%d student record</item>
+        <item quantity="other">%d student records</item>
+    </plurals>
+</resources>
