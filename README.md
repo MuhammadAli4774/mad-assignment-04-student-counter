@@ -60,6 +60,9 @@ Emulator Suite. Three saves created Student-01 through Student-03. After an
 app force-stop and relaunch, the next save created Student-04. The app then
 displayed all four records and blocked a save with both fields blank.
 
-The app screenshots are pending a readable emulator capture.
+| Input and records | Restart and validation |
+| --- | --- |
+| [Student input](docs/screenshots/input-screen.png) | [Student-04 after restart](docs/screenshots/restart-student-04.png) |
+| [Saved students](docs/screenshots/saved-students.png) | [Blank input validation](docs/screenshots/blank-validation.png) |
 
 [Firestore emulator record data](docs/firestore-emulator-records.json)
