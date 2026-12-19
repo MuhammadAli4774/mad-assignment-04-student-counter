@@ -8,9 +8,9 @@ ID, name and section. The list is sorted by the numeric sequence.
 
 ## Tools
 
-Android Studio, Java 17, XML, Android SDK 35, Gradle and Cloud Firestore.
+Android Studio, Java 17, XML, Android SDK 36, Gradle and Cloud Firestore.
 
-## Setup
+## Hosted Firebase setup
 
 1. Open the StudentCounter folder in Android Studio and use JDK 17 for Gradle.
 2. In Firebase Console, create a project and register an Android app with the
@@ -37,13 +37,23 @@ repeating demonstrations.
 Each record contains `name`, `section`, and `sequence`. The numeric field
 keeps the list in order beyond Student-99.
 
-## Demo and screenshots
+## Run with the Local Emulator Suite
 
-On a fresh demo database, save three sample students. Capture the input screen
-and the Firestore collection, with `name` and `section` visible for each of
-Student-01 through Student-03. Close and reopen the app, save a fourth sample,
-and capture both the Student-04 confirmation and the Saved Students screen.
-Finally try a blank name or section and record the message.
+Start the Firestore emulator from the project folder.
 
-Place the running app's screenshots in `docs/screenshots/` and add them to
-this section before submitting the repository. Use sample student names.
+`firebase emulators:start --only firestore --project demo-student-counter`
+
+Start an Android Studio emulator in Device Manager. Build and install the
+local demo from this folder. Use `gradlew.bat` instead of `./gradlew` on Windows.
+
+`./gradlew -PstudentCounterEmulator=true installDebug`
+
+The demo connects to the Firestore emulator on the host machine at
+`10.0.2.2:8080`. Open `http://localhost:4000/firestore` to inspect the records.
+Restarting the Android app leaves the emulator database running. Stops or
+resets of the database emulator itself can clear its data.
+
+## Verification
+
+The Android debug build succeeded. Run the save, restart, list, and empty-field
+checks with the local emulator or a configured Firebase project.

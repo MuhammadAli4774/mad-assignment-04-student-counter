@@ -1,11 +1,18 @@
 plugins {
     id 'com.android.application'
-    id 'com.google.gms.google-services'
+    id 'com.google.gms.google-services' apply false
+}
+
+def useFirestoreEmulator = providers.gradleProperty('studentCounterEmulator')
+        .map { it.toBoolean() }.orElse(false).get()
+
+if (!useFirestoreEmulator) {
+    apply plugin: 'com.google.gms.google-services'
 }
 
 android {
     namespace 'edu.uol.studentcounter'
-    compileSdk 35
+    compileSdk 36
 
     defaultConfig {
         applicationId 'edu.uol.studentcounter'
@@ -13,6 +20,12 @@ android {
         targetSdk 34
         versionCode 1
         versionName '1.0'
+        buildConfigField 'boolean', 'USE_FIRESTORE_EMULATOR', useFirestoreEmulator.toString()
+        manifestPlaceholders = [allowDemoCleartext: useFirestoreEmulator.toString()]
+    }
+
+    buildFeatures {
+        buildConfig true
     }
 
     compileOptions {
@@ -22,6 +35,6 @@ android {
 }
 
 dependencies {
-    implementation platform('com.google.firebase:firebase-bom:33.7.0')
+    implementation platform('com.google.firebase:firebase-bom:34.2.0')
     implementation 'com.google.firebase:firebase-firestore'
 }
