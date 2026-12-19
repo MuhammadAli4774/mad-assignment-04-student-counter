@@ -53,7 +53,13 @@ The demo connects to the Firestore emulator on the host machine at
 Restarting the Android app leaves the emulator database running. Stops or
 resets of the database emulator itself can clear its data.
 
-## Verification
+## Demo results
 
-The Android debug build succeeded. Run the save, restart, list, and empty-field
-checks with the local emulator or a configured Firebase project.
+All four checks passed on an Android API 28 emulator with Firebase Local
+Emulator Suite. Three saves created Student-01 through Student-03. After an
+app force-stop and relaunch, the next save created Student-04. The app then
+displayed all four records and blocked a save with both fields blank.
+
+The app screenshots are pending a readable emulator capture.
+
+[Firestore emulator record data](docs/firestore-emulator-records.json)
