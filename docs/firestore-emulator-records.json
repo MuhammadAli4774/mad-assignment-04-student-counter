@@ -1,0 +1,78 @@
+{
+  "students": [
+    {
+      "name": "projects/demo-student-counter/databases/(default)/documents/students/Student-01",
+      "fields": {
+        "sequence": {
+          "integerValue": "1"
+        },
+        "name": {
+          "stringValue": "Areeba Khan"
+        },
+        "section": {
+          "stringValue": "7X"
+        }
+      },
+      "createTime": "2026-12-19T17:32:01.231406Z",
+      "updateTime": "2026-12-19T17:32:01.231406Z"
+    },
+    {
+      "name": "projects/demo-student-counter/databases/(default)/documents/students/Student-02",
+      "fields": {
+        "sequence": {
+          "integerValue": "2"
+        },
+        "name": {
+          "stringValue": "Hamza Raza"
+        },
+        "section": {
+          "stringValue": "7X"
+        }
+      },
+      "createTime": "2026-12-19T17:32:39.632271Z",
+      "updateTime": "2026-12-19T17:32:39.632271Z"
+    },
+    {
+      "name": "projects/demo-student-counter/databases/(default)/documents/students/Student-03",
+      "fields": {
+        "sequence": {
+          "integerValue": "3"
+        },
+        "name": {
+          "stringValue": "Zainab Ali"
+        },
+        "section": {
+          "stringValue": "7W"
+        }
+      },
+      "createTime": "2026-12-19T17:33:23.955577Z",
+      "updateTime": "2026-12-19T17:33:23.955577Z"
+    },
+    {
+      "name": "projects/demo-student-counter/databases/(default)/documents/students/Student-04",
+      "fields": {
+        "sequence": {
+          "integerValue": "4"
+        },
+        "name": {
+          "stringValue": "Saad Ahmed"
+        },
+        "section": {
+          "stringValue": "7X"
+        }
+      },
+      "createTime": "2026-12-19T17:34:22.287439Z",
+      "updateTime": "2026-12-19T17:34:22.287439Z"
+    }
+  ],
+  "counter": {
+    "name": "projects/demo-student-counter/databases/(default)/documents/counters/students",
+    "fields": {
+      "nextNumber": {
+        "integerValue": "5"
+      }
+    },
+    "createTime": "2026-12-19T17:32:01.231406Z",
+    "updateTime": "2026-12-19T17:34:22.287439Z"
+  }
+}
